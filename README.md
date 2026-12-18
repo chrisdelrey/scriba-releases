@@ -49,7 +49,8 @@ Jump to [Download and install](#download-and-install).
   questions and ideas, keep some private.
 - **Ask Scriba** questions across all your meetings ("what did we promise Acme?",
   "open action items for me") and get answers with links to the moment it was said.
-- **Action items** across meetings, ticked off as you go.
+- **Action items** across meetings, ticked off as you go, filtered by person, company,
+  folder or the ones nobody owns yet.
 - **People and companies**: everyone you've met with, grouped by organisation.
 - **Folders** that act as profiles: a client folder gives its meetings the right template,
   fields and save location.
