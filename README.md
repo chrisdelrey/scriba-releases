@@ -49,6 +49,8 @@ Jump to [Download and install](#download-and-install).
   questions and ideas, keep some private.
 - **Ask Scriba** questions across all your meetings ("what did we promise Acme?",
   "open action items for me") and get answers with links to the moment it was said.
+  It also brings up what may need you by itself: promises coming due, late, or never
+  mentioned again.
 - **Action items** across meetings, ticked off as you go, filtered by person, company,
   folder or the ones nobody owns yet.
 - **People and companies**: everyone you've met with, grouped by organisation.
@@ -75,8 +77,7 @@ you choose a cloud transcription service instead of the built-in one).
 
 Scriba is an early release made by one person, used daily on real calls. Windows is the
 main platform; macOS and Linux builds are previews. Each release's notes list what
-changed, known issues and what's coming next. Installed copies on Windows and macOS
-update themselves.
+changed, known issues and what's coming next. Installed copies update themselves.
 
 ## Download and install
 
@@ -98,8 +99,7 @@ unsigned: on first launch open **System Settings › Privacy & Security** and cl
 
 ### Linux (x86_64)
 
-One line installs the dependencies and the package, and re-running it updates (Linux
-builds have no in-app updater):
+One line installs the dependencies and the package; Scriba then updates itself:
 
 ```sh
 curl -fsSL https://github.com/chrisdelrey/scriba-releases/releases/latest/download/install-linux.sh | bash
@@ -111,10 +111,9 @@ Debian, Ubuntu and derivatives get the `.deb`; other distributions get the AppIm
 `Scriba_<version>_amd64.deb` or the `.AppImage` from the release by hand; the script
 checks every download against `SHA256SUMS.txt`.
 
-On Linux Scriba does everything except record a call: the microphone works where
-ALSA/PulseAudio/PipeWire exposes it, but call-audio capture, meeting detection and the
-"Meeting over?" prompt are Windows/macOS only. Import recordings, or use the machine for
-notes, Ask Scriba and sync.
+Recording a call and noticing meetings need PulseAudio or PipeWire, which every current
+desktop has. The one difference from Windows and macOS: the mini recorder can't be left out
+of a share of your whole screen, so share a single window.
 
 ### First launch
 
